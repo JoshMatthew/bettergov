@@ -209,8 +209,8 @@ const Navbar: React.FC = () => {
       </div>
 
       {/* Mobile menu */}
-      <div className={`md:hidden ${isOpen ? 'block' : 'hidden'}`}>
-        <div className="pt-2 pb-4 space-y-1 border-t border-gray-200 bg-white">
+      <div className={`md:hidden transition-all duration-300 relative top-0 block -right-[100%] ${isOpen ? '-translate-x-[100%]' : ''}`}>
+        <div className="absolute w-full pt-2 pb-4 space-y-1 border-t border-gray-200 bg-white">
           {mainNavigation.map((item) => (
             <div key={item.label}>
               <button
